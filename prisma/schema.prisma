@@ -1,0 +1,173 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// User model - stores user account information
+model User {
+  id            String   @id @default(cuid())
+  email         String   @unique
+  password      String?
+  name          String?
+  image         String?
+  emailVerified DateTime?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  // Relations
+  subscription  Subscription?
+  stories       Story[]
+  preferences   UserPreferences?
+  payments      Payment[]
+  accounts      Account[]
+  sessions      Session[]
+
+  @@map("users")
+}
+
+// NextAuth Account model
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String? @db.Text
+  access_token      String? @db.Text
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String? @db.Text
+  session_state     String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+  @@map("accounts")
+}
+
+// NextAuth Session model
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("sessions")
+}
+
+// NextAuth VerificationToken model
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+  @@map("verification_tokens")
+}
+
+// Subscription model - handles premium features
+model Subscription {
+  id          String      @id @default(cuid())
+  userId      String      @unique
+  planType    PlanType    @default(FREE)
+  status      SubStatus   @default(ACTIVE)
+  startDate   DateTime    @default(now())
+  endDate     DateTime?
+  createdAt   DateTime    @default(now())
+  updatedAt   DateTime    @updatedAt
+
+  user        User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  payments    Payment[]
+
+  @@map("subscriptions")
+}
+
+// Story model - generated sleep stories
+model Story {
+  id          String      @id @default(cuid())
+  userId      String
+  mood        String
+  moodDetail  String?     @db.Text
+  content     String      @db.Text
+  audioUrl    String?
+  duration    Int         // Duration in minutes
+  createdAt   DateTime    @default(now())
+
+  user        User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("stories")
+}
+
+// UserPreferences model - user settings
+model UserPreferences {
+  id                 String  @id @default(cuid())
+  userId             String  @unique
+  preferredVoice     String? @default("rachel")
+  preferredDuration  Int     @default(10)
+  autoPlay           Boolean @default(true)
+  language           String  @default("en")
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+
+  user               User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("user_preferences")
+}
+
+// Payment model - payment records
+model Payment {
+  id            String          @id @default(cuid())
+  userId        String
+  subscriptionId String?
+  provider      PaymentProvider
+  providerId    String          // Stripe Payment Intent ID / Alipay order ID etc
+  amount        Float
+  currency      String          @default("usd")
+  status        PaymentStatus   @default(PENDING)
+  metadata      Json?
+  createdAt     DateTime        @default(now())
+  updatedAt     DateTime        @updatedAt
+
+  user          User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  subscription  Subscription?   @relation(fields: [subscriptionId], references: [id])
+
+  @@map("payments")
+}
+
+// Enums for Payment
+enum PaymentProvider {
+  STRIPE
+  ALIPAY
+  WECHAT
+}
+
+enum PaymentStatus {
+  PENDING
+  COMPLETED
+  FAILED
+  REFUNDED
+  CANCELED
+}
+
+// Enums
+enum PlanType {
+  FREE
+  PREMIUM
+  PRO
+}
+
+enum SubStatus {
+  ACTIVE
+  CANCELED
+  EXPIRED
+  PENDING
+}

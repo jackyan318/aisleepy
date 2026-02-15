@@ -1,0 +1,139 @@
+{
+  "common": {
+    "appName": "AiSleepy",
+    "loading": "加载中...",
+    "error": "出错了，请重试。",
+    "language": "语言"
+  },
+  "auth": {
+    "welcomeBack": "欢迎回来",
+    "signInToAccount": "登录您的 AiSleepy 账户",
+    "email": "邮箱",
+    "password": "密码",
+    "confirmPassword": "确认密码",
+    "name": "姓名（可选）",
+    "namePlaceholder": "您的姓名",
+    "emailPlaceholder": "you@example.com",
+    "passwordPlaceholder": "输入您的密码",
+    "confirmPasswordPlaceholder": "确认您的密码",
+    "passwordHint": "至少6个字符",
+    "signIn": "登录",
+    "signingIn": "登录中...",
+    "signUp": "注册",
+    "createAccount": "创建账户",
+    "creatingAccount": "创建账户中...",
+    "startJourney": "开启您的优质睡眠之旅",
+    "noAccount": "还没有账户？",
+    "hasAccount": "已有账户？",
+    "invalidCredentials": "邮箱或密码无效",
+    "passwordMismatch": "两次密码不一致",
+    "passwordTooShort": "密码至少需要6个字符",
+    "registrationFailed": "注册失败",
+    "signOut": "退出登录"
+  },
+  "home": {
+    "title": "你现在感觉如何？",
+    "subtitle": "告诉我们你的心情，我们会为你创造完美的睡前故事",
+    "selectMood": "选择你的心情",
+    "selectMoodDescription": "选择最能描述你现在感受的情绪",
+    "tellMore": "告诉我们更多（可选）",
+    "tellMoreDescription": "添加任何关于你心中所想的细节",
+    "tellMorePlaceholder": "例如：工作了一天，在想明天的会议...",
+    "storyLength": "故事长度",
+    "storyLengthDescription": "你希望故事有多长？",
+    "generateStory": "生成我的故事",
+    "creatingStory": "正在创建你的故事..."
+  },
+  "mood": {
+    "relaxed": "放松",
+    "anxious": "焦虑",
+    "sad": "悲伤",
+    "happy": "开心",
+    "stressed": "压力大",
+    "neutral": "平静"
+  },
+  "player": {
+    "yourStory": "你的 {duration} 分钟故事",
+    "taleForMood": "一个适合你{mood}心情的故事",
+    "loadingStory": "正在加载你的故事...",
+    "backgroundMusic": "背景音乐",
+    "off": "关",
+    "loud": "响",
+    "hideStoryText": "隐藏故事文本",
+    "showStoryText": "显示故事文本",
+    "newStory": "新故事"
+  },
+  "profile": {
+    "title": "个人资料",
+    "subscription": "订阅",
+    "subscriptionDescription": "您当前的套餐和权益",
+    "freePlan": "免费版",
+    "freePlanDescription": "每天1个故事，最长10分钟",
+    "activeUntil": "有效期至 {date}",
+    "active": "有效",
+    "upgradeToPremium": "升级到高级版",
+    "recentStories": "最近的故事",
+    "recentStoriesDescription": "您之前生成的故事",
+    "noStories": "还没有故事。生成你的第一个故事吧！",
+    "play": "播放",
+    "settings": "设置",
+    "notSet": "未设置"
+  },
+  "subscription": {
+    "premium": "高级版",
+    "pro": "专业版",
+    "free": "免费版",
+    "perMonth": "/月",
+    "premiumFeatures": {
+      "unlimitedStories": "无限故事",
+      "longerDuration": "最长20分钟故事",
+      "priority": "优先生成",
+      "noAds": "无广告体验"
+    },
+    "proFeatures": {
+      "unlimitedStories": "无限故事",
+      "longerDuration": "最长30分钟故事",
+      "priority": "最高优先级生成",
+      "noAds": "无广告体验",
+      "customVoices": "自定义声音选择",
+      "offlineMode": "离线模式"
+    },
+    "choosePlan": "选择您的套餐",
+    "upgrade": "升级",
+    "currentPlan": "当前套餐"
+  },
+  "payment": {
+    "selectMethod": "选择支付方式",
+    "creditCard": "信用卡",
+    "alipay": "支付宝",
+    "wechat": "微信支付",
+    "processing": "处理支付中...",
+    "success": "支付成功！",
+    "failed": "支付失败，请重试。",
+    "cancel": "取消",
+    "securePayment": "由 Stripe 提供安全支付"
+  },
+  "duration": {
+    "minutes": "{count} 分钟",
+    "short": "短 ({min}-{max} 分钟)",
+    "medium": "中 ({min}-{max} 分钟)",
+    "long": "长 ({min}-{max} 分钟)"
+  },
+  "timer": {
+    "sleepTimer": "睡眠定时器",
+    "setTimer": "设置定时",
+    "off": "关闭",
+    "minutes": "{count} 分钟",
+    "endOfStory": "故事结束"
+  },
+  "errors": {
+    "generateStoryFailed": "生成故事失败",
+    "noStory": "未找到故事",
+    "unauthorized": "请登录以继续"
+  },
+  "offline": {
+    "title": "您已离线",
+    "message": "看起来您已经断开了网络连接。请检查您的连接后重试。",
+    "retry": "重试"
+  }
+}

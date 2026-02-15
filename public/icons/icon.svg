@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A1A2E"/>
+      <stop offset="100%" style="stop-color:#16213E"/>
+    </linearGradient>
+    <linearGradient id="moon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6B5B95"/>
+      <stop offset="100%" style="stop-color:#9B8ABF"/>
+    </linearGradient>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="240" fill="url(#bg)"/>
+  <!-- Moon -->
+  <circle cx="280" cy="220" r="100" fill="url(#moon)"/>
+  <circle cx="320" cy="180" r="80" fill="url(#bg)"/>
+  <!-- Stars -->
+  <circle cx="120" cy="150" r="8" fill="#FFE66D"/>
+  <circle cx="400" cy="350" r="6" fill="#FFE66D"/>
+  <circle cx="150" cy="380" r="5" fill="#FFE66D"/>
+  <circle cx="380" cy="130" r="7" fill="#FFE66D"/>
+  <circle cx="200" cy="400" r="4" fill="#FFE66D"/>
+  <!-- Z's for sleep -->
+  <text x="340" y="280" font-family="Arial, sans-serif" font-size="60" font-weight="bold" fill="#6B5B95" opacity="0.8">z</text>
+  <text x="380" y="240" font-family="Arial, sans-serif" font-size="45" font-weight="bold" fill="#6B5B95" opacity="0.6">z</text>
+  <text x="410" y="210" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#6B5B95" opacity="0.4">z</text>
+</svg>

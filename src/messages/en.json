@@ -1,0 +1,139 @@
+{
+  "common": {
+    "appName": "AiSleepy",
+    "loading": "Loading...",
+    "error": "Something went wrong. Please try again.",
+    "language": "Language"
+  },
+  "auth": {
+    "welcomeBack": "Welcome back",
+    "signInToAccount": "Sign in to your AiSleepy account",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "name": "Name (optional)",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "you@example.com",
+    "passwordPlaceholder": "Enter your password",
+    "confirmPasswordPlaceholder": "Confirm your password",
+    "passwordHint": "At least 6 characters",
+    "signIn": "Sign in",
+    "signingIn": "Signing in...",
+    "signUp": "Sign up",
+    "createAccount": "Create an account",
+    "creatingAccount": "Creating account...",
+    "startJourney": "Start your journey to better sleep",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "invalidCredentials": "Invalid email or password",
+    "passwordMismatch": "Passwords do not match",
+    "passwordTooShort": "Password must be at least 6 characters",
+    "registrationFailed": "Registration failed",
+    "signOut": "Sign Out"
+  },
+  "home": {
+    "title": "How are you feeling?",
+    "subtitle": "Tell us your mood and we'll create the perfect bedtime story for you",
+    "selectMood": "Select your mood",
+    "selectMoodDescription": "Choose the emotion that best describes how you feel right now",
+    "tellMore": "Tell us more (optional)",
+    "tellMoreDescription": "Add any details about what's on your mind",
+    "tellMorePlaceholder": "e.g., Had a long day at work, thinking about tomorrow's meeting...",
+    "storyLength": "Story Length",
+    "storyLengthDescription": "How long should your story be?",
+    "generateStory": "Generate My Story",
+    "creatingStory": "Creating your story..."
+  },
+  "mood": {
+    "relaxed": "Relaxed",
+    "anxious": "Anxious",
+    "sad": "Sad",
+    "happy": "Happy",
+    "stressed": "Stressed",
+    "neutral": "Neutral"
+  },
+  "player": {
+    "yourStory": "Your {duration}-Minute Story",
+    "taleForMood": "A tale for when you're feeling {mood}",
+    "loadingStory": "Loading your story...",
+    "backgroundMusic": "Background Music",
+    "off": "Off",
+    "loud": "Loud",
+    "hideStoryText": "Hide Story Text",
+    "showStoryText": "Show Story Text",
+    "newStory": "New Story"
+  },
+  "profile": {
+    "title": "Profile",
+    "subscription": "Subscription",
+    "subscriptionDescription": "Your current plan and benefits",
+    "freePlan": "Free Plan",
+    "freePlanDescription": "1 story per day, up to 10 minutes",
+    "activeUntil": "Active until {date}",
+    "active": "Active",
+    "upgradeToPremium": "Upgrade to Premium",
+    "recentStories": "Recent Stories",
+    "recentStoriesDescription": "Your previously generated stories",
+    "noStories": "No stories yet. Generate your first one!",
+    "play": "Play",
+    "settings": "Settings",
+    "notSet": "Not set"
+  },
+  "subscription": {
+    "premium": "Premium",
+    "pro": "Pro",
+    "free": "Free",
+    "perMonth": "/month",
+    "premiumFeatures": {
+      "unlimitedStories": "Unlimited stories",
+      "longerDuration": "Up to 20 minute stories",
+      "priority": "Priority generation",
+      "noAds": "Ad-free experience"
+    },
+    "proFeatures": {
+      "unlimitedStories": "Unlimited stories",
+      "longerDuration": "Up to 30 minute stories",
+      "priority": "Highest priority generation",
+      "noAds": "Ad-free experience",
+      "customVoices": "Custom voice selection",
+      "offlineMode": "Offline mode"
+    },
+    "choosePlan": "Choose Your Plan",
+    "upgrade": "Upgrade",
+    "currentPlan": "Current Plan"
+  },
+  "payment": {
+    "selectMethod": "Select Payment Method",
+    "creditCard": "Credit Card",
+    "alipay": "Alipay",
+    "wechat": "WeChat Pay",
+    "processing": "Processing payment...",
+    "success": "Payment successful!",
+    "failed": "Payment failed. Please try again.",
+    "cancel": "Cancel",
+    "securePayment": "Secure payment powered by Stripe"
+  },
+  "duration": {
+    "minutes": "{count} minutes",
+    "short": "Short ({min}-{max} min)",
+    "medium": "Medium ({min}-{max} min)",
+    "long": "Long ({min}-{max} min)"
+  },
+  "timer": {
+    "sleepTimer": "Sleep Timer",
+    "setTimer": "Set Timer",
+    "off": "Off",
+    "minutes": "{count} min",
+    "endOfStory": "End of story"
+  },
+  "errors": {
+    "generateStoryFailed": "Failed to generate story",
+    "noStory": "No story found",
+    "unauthorized": "Please sign in to continue"
+  },
+  "offline": {
+    "title": "You're Offline",
+    "message": "It looks like you've lost your internet connection. Please check your connection and try again.",
+    "retry": "Retry"
+  }
+}
